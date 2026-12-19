@@ -38,9 +38,9 @@
   .btn.primary{background:var(--fg);color:var(--bg)}
   .btn.primary:hover{transform:translateY(-2px)}
   .btn.ghost:hover{background:var(--fg);color:var(--bg)}
-  .cover{margin-top:clamp(2rem,5vw,3rem);aspect-ratio:3/4;border-radius:22px;overflow:hidden;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-soft),var(--bg-alt))}
+  .cover{margin-top:clamp(2rem,5vw,3rem);aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-soft),var(--bg-alt))}
   @media(min-width:760px){.cover{aspect-ratio:16/9}}
-  .cover img{height:90%;width:auto;max-width:92%;object-fit:contain;border-radius:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .cover img{width:100%;height:100%;object-fit:cover;display:block}
   .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-soft),var(--bg-alt));color:var(--subtle);font-size:.85rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:1rem}
   .ph svg{width:34px;height:34px;margin-bottom:.6rem;opacity:.6}
   section{padding:clamp(2rem,5vw,3.5rem) 0}
@@ -78,7 +78,7 @@
     <div class="tags"><span class="tag">NestJS</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Swagger</span><span class="tag">Paymob</span></div>
     <div class="actions"><a class="btn primary" href="https://github.com/Halimmsbah" target="_blank" rel="noreferrer noopener">View on GitHub <span aria-hidden="true">↗</span></a><a class="btn ghost" href="/#projects-section">Back to Work</a></div>
     <p class="note">This project's live link is private — the case study covers the architecture and scope.</p>
-    <div class="cover"><img src="cover.jpeg" alt="Quran Yutla — brand splash screen" loading="eager" /></div>
+    <div class="cover"><img src="cover.jpeg" alt="Quran Yutla — onboarding, AI recitation results and the Mushaf view" loading="eager" /></div>
   </div>
   <section class="split">
     <div><div class="lbl">Overview</div><h2>What it is</h2></div>
